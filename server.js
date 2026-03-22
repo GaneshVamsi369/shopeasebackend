@@ -8,10 +8,7 @@ connectDB();
 
 const app = express();
 
-app.use(cors({
-  origin: process.env.NODE_ENV === 'production' ? true : 'https://shopeasefrontend-eixv.vercel.app/',
-  credentials: true,
-}));
+app.use(cors());
 app.use(express.json());
 
 // Routes
