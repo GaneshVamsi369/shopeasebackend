@@ -9,7 +9,7 @@ connectDB();
 const app = express();
 
 app.use(cors({
-  origin: process.env.NODE_ENV === 'production' ? false : 'http://localhost:5173',
+  origin: process.env.NODE_ENV === 'production' ? false : 'https://shopeasefrontend-eixv.vercel.app/',
   credentials: true,
 }));
 app.use(express.json());
